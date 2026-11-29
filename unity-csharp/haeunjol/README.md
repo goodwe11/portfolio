@@ -13,7 +13,7 @@
 원인이 **상태 판정 시점과 이벤트 실행 순서**에 있음을 확인. 실행 순서를 정리하고 예외 처리를 보강해 해결.
 
 ## 영상
-▶ (YouTube 링크 입력)
+▶ https://youtu.be/MywG2d-7H9c
 
 ## Screenshots
 <img src="screenshots/01.png" width="15%"> <img src="screenshots/02.png" width="15%"> <img src="screenshots/03.png" width="15%"> <img src="screenshots/04.png" width="15%"> <img src="screenshots/05.png" width="15%"> <img src="screenshots/06.png" width="15%">
