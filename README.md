@@ -32,4 +32,4 @@ PHP・MySQLによるWebアプリ、Unity(C#)によるアプリ開発の経験が
 日本のお客様と韓国の開発チームをつなぐブリッジ役として貢献したいと考えています。
 
 ## Contact
-- Email: judowon39@naver.com
+- Email: khrone39@gmail.com
