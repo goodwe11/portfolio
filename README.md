@@ -22,7 +22,7 @@
 | [윷놀이](java/yut-game) | Console | Java | 고등학교 과제 · 객체 분리(Pan, Yut, Play) |
 
 ## 하은절 소개 영상 (1분)
-▶ 영상 링크: (YouTube 업로드 후 링크 입력)
+▶ https://youtu.be/MywG2d-7H9c
 
 ---
 
